@@ -18,12 +18,12 @@ The starter lab works offline with Python 3.9+ and SQLite; it demonstrates dupli
 
 [Existing secure Stripe checkout — A$97](https://buy.stripe.com/4gM3cv0uX0sieh2d78dwc00)
 
-### → [TOOLKIT / STORE](https://samhiotisiddn-jpg.github.io/ironvision-store/) — agent mega-pack · 50 income-automation prompts · UI kit · free field-manual sample
+### → [TOOLKIT ARCHIVE & FREE SAMPLE](https://samhiotisiddn-jpg.github.io/ironvision-store/) — historical project concepts and a standalone field-manual sample; not current paid offers
 
 | Project | What it is |
 |---|---|
 | [termux-agent-field-manual](https://github.com/samhiotisiddn-jpg/termux-agent-field-manual) | Every Termux/ARM64 production failure mode and its fix |
 | [fractalmesh-ui-kit](https://github.com/samhiotisiddn-jpg/fractalmesh-ui-kit) | Single-file zero-dependency dark dashboard template |
-| [ironvision-store](https://github.com/samhiotisiddn-jpg/ironvision-store) | The storefront itself — auto-deployed by an agent |
+| [ironvision-store](https://github.com/samhiotisiddn-jpg/ironvision-store) | Historical toolkit showcase and free technical sample |
 
 Build log on [dev.to](https://dev.to/sam_hiotis_117598dbfa3ac2) — practical engineering notes.
