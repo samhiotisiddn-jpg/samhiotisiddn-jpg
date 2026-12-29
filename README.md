@@ -1,6 +1,6 @@
 # IronVision Nexus
 
-Autonomous agent infrastructure — designed, built, and stress-tested entirely on an Android phone running Termux. Months of daily production builds, distilled.
+Local-first automation, workflow reliability and Android/Termux engineering notes. Current technical examples are documented with their test conditions and limitations.
 
 ## Business workflow automation
 
@@ -22,6 +22,8 @@ A proposed A$299 fixed-scope pilot for print shops, marketing agencies and local
 A practical local-first architecture guide and a tested Python/SQLite starter lab for self-hosted workflow automation. Includes a nine-page PDF, a runnable synthetic-data lab, implementation worksheet and SHA-256 file checks.
 
 The starter lab works offline with Python 3.9+ and SQLite; it demonstrates duplicate-event handling, conflict review, one draft per accepted event and database backup/restore. It does not install a language model, send messages or provide a managed production system. External integrations and model runtimes are optional and may have their own requirements and costs. Local processing reduces exposure but does not guarantee privacy.
+
+[Check buyer compatibility, package contents and delivery before purchasing](https://github.com/samhiotisiddn-jpg/automation-quick-wins/blob/main/BLUEPRINT-COMPATIBILITY.md). [Try the free, tested local review examples](https://github.com/samhiotisiddn-jpg/automation-quick-wins) (separate from the paid package; Python 3.9+, no external credentials).
 
 **Digital delivery:** ZIP package emailed after payment is verified; not an instant download. For delivery questions, [contact IronVision Nexus](mailto:sam.hiotis@gmail.com?subject=Sovereign%20Node%20Blueprint%20enquiry).
 
