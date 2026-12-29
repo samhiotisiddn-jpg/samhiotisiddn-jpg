@@ -11,6 +11,10 @@ IronVision Nexus offers a fixed-scope **A$299 AI Automation Audit** for Australi
 
 [See the tested workflow example, ROI calculation and structured project intake](https://github.com/samhiotisiddn-jpg/automation-quick-wins/blob/main/WORKFLOW-AUDIT.md).
 
+## Print-to-paid campaign intelligence
+
+A proposed A$299 fixed-scope pilot for print shops, marketing agencies and local businesses: two QR placements, an existing conversion route and a measurable review report. [Pilot details and enquiry](https://github.com/samhiotisiddn-jpg/automation-quick-wins/blob/main/CAMPAIGN-PILOT.md). No personal device tracking; verify scope and payment arrangements first.
+
 ## Sovereign Node Blueprint — A$97 AUD
 
 A practical local-first architecture guide and a tested Python/SQLite starter lab for self-hosted workflow automation. Includes a nine-page PDF, a runnable synthetic-data lab, implementation worksheet and SHA-256 file checks.
