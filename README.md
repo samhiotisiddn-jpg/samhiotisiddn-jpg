@@ -4,12 +4,12 @@ Local-first automation, workflow reliability and Android/Termux engineering note
 
 ## Business workflow automation
 
-IronVision Nexus offers a fixed-scope **A$299 AI Automation Audit** for Australian businesses. It covers one workflow, a written process map, prioritised improvements, implementation risks and a practical roadmap. Typical delivery is 48–72 hours after scope, payment and required information are confirmed.
+Are enquiries getting lost between your inbox, website form and CRM, or being copied twice? IronVision Nexus offers a fixed-scope **A$299 AI Automation Audit** for Australian businesses. It covers one workflow, a written process map, prioritised improvements, implementation risks and a practical roadmap. Typical delivery is 48–72 hours after scope, payment and required information are confirmed.
 
 **Project enquiries:** [Use the secure project enquiry form](https://samhiotis.wixforms.com/f/7543664809208710151) or email [sam.hiotis@gmail.com](mailto:sam.hiotis@gmail.com?subject=IronVision%20Nexus%20automation%20enquiry). Describe the workflow you want to improve; no passwords or customer records are needed at this stage.
 
 
-[See the tested workflow example, ROI calculation and structured project intake](https://github.com/samhiotisiddn-jpg/automation-quick-wins/blob/main/WORKFLOW-AUDIT.md).
+[See the tested local workflow example, proposed acceptance checks and value calculation](https://github.com/samhiotisiddn-jpg/automation-quick-wins/blob/main/WORKFLOW-AUDIT.md).
 
 ## Print-to-paid campaign intelligence
 
