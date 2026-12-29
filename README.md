@@ -8,6 +8,16 @@ IronVision Nexus offers a fixed-scope **A$299 AI Automation Audit** for Australi
 
 **Project enquiries:** [sam.hiotis@gmail.com](mailto:sam.hiotis@gmail.com?subject=IronVision%20Nexus%20automation%20enquiry). Describe the workflow you want to improve; no passwords or customer records are needed at this stage.
 
+## Sovereign Node Blueprint — A$97 AUD
+
+A practical local-first architecture guide and a tested Python/SQLite starter lab for self-hosted workflow automation. Includes a nine-page PDF, a runnable synthetic-data lab, implementation worksheet and SHA-256 file checks.
+
+The starter lab works offline with Python 3.9+ and SQLite; it demonstrates duplicate-event handling, conflict review, one draft per accepted event and database backup/restore. It does not install a language model, send messages or provide a managed production system. External integrations and model runtimes are optional and may have their own requirements and costs. Local processing reduces exposure but does not guarantee privacy.
+
+**Digital delivery:** ZIP package emailed after payment is verified; not an instant download. For delivery questions, [contact IronVision Nexus](mailto:sam.hiotis@gmail.com?subject=Sovereign%20Node%20Blueprint%20enquiry).
+
+[Existing secure Stripe checkout — A$97](https://buy.stripe.com/4gM3cv0uX0sieh2d78dwc00)
+
 ### → [TOOLKIT / STORE](https://samhiotisiddn-jpg.github.io/ironvision-store/) — agent mega-pack · 50 income-automation prompts · UI kit · free field-manual sample
 
 | Project | What it is |
