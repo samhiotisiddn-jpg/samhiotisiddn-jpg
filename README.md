@@ -19,7 +19,9 @@ The starter lab works offline with Python 3.9+ and SQLite; it demonstrates dupli
 
 **Digital delivery:** ZIP package emailed after payment is verified; not an instant download. For delivery questions, [contact IronVision Nexus](mailto:sam.hiotis@gmail.com?subject=Sovereign%20Node%20Blueprint%20enquiry).
 
-[Existing secure Stripe checkout — A$97](https://buy.stripe.com/4gM3cv0uX0sieh2d78dwc00)
+[Existing secure Stripe checkout — A$97](https://buy.stripe.com/4gM3cv0uX0sieh2d78dwc00?client_reference_id=ivn-blueprint-profile)
+
+The campaign label identifies this public listing only; it is the same checkout and price. [Untagged checkout](https://buy.stripe.com/4gM3cv0uX0sieh2d78dwc00).
 
 ### → [TOOLKIT ARCHIVE & FREE SAMPLE](https://samhiotisiddn-jpg.github.io/ironvision-store/) — historical project concepts and a standalone field-manual sample; not current paid offers
 
